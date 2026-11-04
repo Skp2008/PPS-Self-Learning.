@@ -1,2 +1,2 @@
-# PPS-Self-Lesrning
+# PPS-Self-Learning
 PPS Self-Learning Assignment
