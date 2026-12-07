@@ -10,6 +10,7 @@ This repository contains my Programming Through Problem Solving (PPS) self-learn
 - Course: Programming Through Problem Solving
 - Branch: Computer Science and Engineering
 - Academic Year: 2026-2027
+- GitHub : github.com/siddhipatil0910@skp/PPS-Self-Learning
 
 ### Repository Structure
 - assignment1_a.c – Syntax Error Debugging
